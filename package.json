@@ -14,7 +14,7 @@
     "typecheck": "bash scripts/typecheck.sh"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",
     "typescript": "~7.0.2",
     "vitest": "^5.0.0"
