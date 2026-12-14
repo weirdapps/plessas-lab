@@ -8,7 +8,7 @@ permissions:
   pull-requests: write
 jobs:
   refresh:
-    uses: weirdapps/shared-workflows/.github/workflows/deps-refresh.yml@6d9bb2b1ac4000e381cc841154b4250efadd405f  # main
+    uses: weirdapps/shared-workflows/.github/workflows/deps-refresh.yml@1a6d10df93d4c9c5078ffb4f0b6f8a60b9ee99ba  # main
     with:
       node_version: '22'
       gate_cmd: npm test
